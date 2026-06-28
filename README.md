@@ -1,0 +1,2 @@
+# Unsupervised-Domain-Adaptation-for-Cross-Domain-Image-Segmentation-
+This project uses DeepLabV3 with a ResNet101 backbone for cross-domain semantic image segmentation. It learns from labeled source-domain images and adapts to unlabeled target-domain images. Performance is evaluated using Pixel Accuracy, IoU, Mean IoU, Dice Coefficient, and F1 Score to achieve accurate segmentation across different domains.
